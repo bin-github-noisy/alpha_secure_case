@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["SLS", "IWI", "LCL"],
+  "key": {
+    "S": "minecraft:string",
+    "L": "minecraft:leather",
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:white_wool",
+    "C": "minecraft:chest"
+  },
+  "result": {"id": "alpha_secure_case:tv115_chest_rig"}
+}

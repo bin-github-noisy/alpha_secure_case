@@ -1,0 +1,18 @@
+{
+  "id": "alpha_secure_case:mbss_chest_rig",
+  "compartments": [
+    [
+      4,
+      3
+    ]
+  ],
+  "rarity": "epic",
+  "tier": 2,
+  "tooltip_prefix": "mbss_chest_rig",
+  "order": 3,
+  "mount": {
+    "scale": 0.75,
+    "center_y": 0.375,
+    "anchor_z": 0.32754
+  }
+}

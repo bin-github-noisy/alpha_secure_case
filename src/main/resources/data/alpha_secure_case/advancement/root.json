@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "got_started": {
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "alpha_secure_case:gui/advancements/backgrounds/ember_case",
+    "description": {
+      "translate": "advancements.alpha_secure_case.root.description"
+    },
+    "icon": {
+      "id": "alpha_secure_case:alpha_case"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.alpha_secure_case.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "got_started"
+    ]
+  ]
+}

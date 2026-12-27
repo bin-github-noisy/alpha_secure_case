@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "N": "minecraft:netherite_scrap",
+    "G": "minecraft:gold_ingot",
+    "M": "alpha_secure_case:gamma_case"
+  },
+  "pattern": [
+    "DND",
+    "GMG",
+    "DND"
+  ],
+  "result": {
+    "id": "alpha_secure_case:theta_case"
+  }
+}

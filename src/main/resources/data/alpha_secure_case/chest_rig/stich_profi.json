@@ -1,0 +1,22 @@
+{
+  "id": "alpha_secure_case:stich_profi",
+  "compartments": [
+    [
+      4,
+      3
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "rarity": "epic",
+  "tier": 2,
+  "tooltip_prefix": "stich_profi",
+  "order": 4,
+  "mount": {
+    "scale": 0.8,
+    "center_y": 0.375,
+    "anchor_z": 0.28684
+  }
+}

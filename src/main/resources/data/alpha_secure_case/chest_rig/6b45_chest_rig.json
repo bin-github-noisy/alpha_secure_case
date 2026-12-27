@@ -1,0 +1,18 @@
+{
+  "id": "alpha_secure_case:6b45_chest_rig",
+  "compartments": [
+    [
+      4,
+      4
+    ]
+  ],
+  "rarity": "epic",
+  "tier": 3,
+  "tooltip_prefix": "6b45_chest_rig",
+  "order": 5,
+  "mount": {
+    "scale": 1.0,
+    "center_y": 0.286,
+    "anchor_z": 0.28214
+  }
+}

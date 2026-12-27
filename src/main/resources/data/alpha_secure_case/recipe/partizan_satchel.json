@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SLS", "LWL", "LIL"],
+  "key": {
+    "S": "minecraft:string",
+    "L": "minecraft:leather",
+    "W": "minecraft:white_wool",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {"id": "alpha_secure_case:partizan_satchel"}
+}

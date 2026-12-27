@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:steel_plate",
+  "level": 1,
+  "resistance": false,
+  "armor": 3.0,
+  "toughness": 1.5,
+  "durability": 500,
+  "rarity": "rare",
+  "tooltip_prefix": "steel_plate",
+  "order": 1
+}

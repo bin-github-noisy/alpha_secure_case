@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "cn.blockforge.generated.alphasecurecase.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractContainerMenuMixin",
+    "InventoryMenuMixin",
+    "IronGolemMixin",
+    "MobTargetMixin",
+    "ServerGamePacketListenerImplMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

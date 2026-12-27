@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:composite_plate",
+  "level": 4,
+  "resistance": false,
+  "armor": 5.0,
+  "toughness": 2.0,
+  "durability": 450,
+  "rarity": "epic",
+  "tooltip_prefix": "composite_plate",
+  "order": 4
+}

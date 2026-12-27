@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SLS", "IWI", "LLL"],
+  "key": {
+    "S": "minecraft:string",
+    "L": "minecraft:leather",
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:white_wool"
+  },
+  "result": {"id": "alpha_secure_case:sanitar_medbag"}
+}

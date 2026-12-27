@@ -1,0 +1,17 @@
+{
+  "id": "alpha_secure_case:lbt_1476a",
+  "compartments": [
+    [
+      5,
+      5
+    ]
+  ],
+  "rarity": "epic",
+  "tooltip_prefix": "lbt_1476a",
+  "order": 5,
+  "mount": {
+    "scale": 0.8,
+    "center_y": 0.33,
+    "anchor_z": 0.174196
+  }
+}

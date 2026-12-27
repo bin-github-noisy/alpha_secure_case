@@ -1,0 +1,12 @@
+{
+  "id": "alpha_secure_case:travel_duffel",
+  "compartments": [
+    [
+      4,
+      3
+    ]
+  ],
+  "rarity": "rare",
+  "tooltip_prefix": "travel",
+  "order": 2
+}

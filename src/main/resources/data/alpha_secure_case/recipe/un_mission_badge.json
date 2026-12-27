@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["PPP", "PIP", "LLL"],
+  "key": {
+    "P": "minecraft:paper",
+    "I": "minecraft:iron_nugget",
+    "L": "minecraft:blue_dye"
+  },
+  "result": {"id": "alpha_secure_case:un_mission_badge"}
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "charged=false,quadrant=0": {
+      "model": "alpha_secure_case:block/ritual_circle_q0"
+    },
+    "charged=false,quadrant=1": {
+      "model": "alpha_secure_case:block/ritual_circle_q1"
+    },
+    "charged=false,quadrant=2": {
+      "model": "alpha_secure_case:block/ritual_circle_q2"
+    },
+    "charged=false,quadrant=3": {
+      "model": "alpha_secure_case:block/ritual_circle_q3"
+    },
+    "charged=true,quadrant=0": {
+      "model": "alpha_secure_case:block/ritual_circle_q0_lit"
+    },
+    "charged=true,quadrant=1": {
+      "model": "alpha_secure_case:block/ritual_circle_q1_lit"
+    },
+    "charged=true,quadrant=2": {
+      "model": "alpha_secure_case:block/ritual_circle_q2_lit"
+    },
+    "charged=true,quadrant=3": {
+      "model": "alpha_secure_case:block/ritual_circle_q3_lit"
+    }
+  }
+}

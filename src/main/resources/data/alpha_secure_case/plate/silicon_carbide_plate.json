@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:silicon_carbide_plate",
+  "level": 6,
+  "resistance": true,
+  "armor": 7.0,
+  "toughness": 3.5,
+  "durability": 950,
+  "rarity": "epic",
+  "tooltip_prefix": "silicon_carbide_plate",
+  "order": 6
+}

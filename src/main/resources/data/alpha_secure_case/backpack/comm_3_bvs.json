@@ -1,0 +1,15 @@
+{
+  "id": "alpha_secure_case:comm_3_bvs",
+  "columns": 2,
+  "rows": 7,
+  "extra_pouches": 4,
+  "rarity": "epic",
+  "tooltip_prefix": "comm_3_bvs",
+  "radar": true,
+  "order": 4,
+  "mount": {
+    "scale": 1.0,
+    "center_y": 0.3,
+    "anchor_z": 0.029026
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SIS", "LWL", "LLL"],
+  "key": {
+    "S": "minecraft:string",
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:leather",
+    "W": "minecraft:white_wool"
+  },
+  "result": {"id": "alpha_secure_case:lbt_1476a"}
+}

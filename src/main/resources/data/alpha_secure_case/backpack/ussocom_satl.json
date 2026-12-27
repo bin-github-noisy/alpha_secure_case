@@ -1,0 +1,25 @@
+{
+  "id": "alpha_secure_case:ussocom_satl",
+  "compartments": [
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "rarity": "epic",
+  "tooltip_prefix": "ussocom_satl",
+  "order": 8,
+  "mount": {
+    "scale": 0.72,
+    "center_y": 0.375,
+    "anchor_z": 0.119042
+  }
+}

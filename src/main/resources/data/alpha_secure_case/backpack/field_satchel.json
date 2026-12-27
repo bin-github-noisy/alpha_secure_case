@@ -1,0 +1,13 @@
+{
+  "id": "alpha_secure_case:field_satchel",
+  "compartments": [
+    [
+      3,
+      3
+    ]
+  ],
+  "rarity": "uncommon",
+  "tooltip_prefix": "satchel",
+  "grant_on_first_join": true,
+  "order": 1
+}

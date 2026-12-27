@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lv119": {
+      "conditions": {"items": [{"items": "alpha_secure_case:ss_lv119"}]},
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {"recipes": "alpha_secure_case:ss_lv119_emergency"},
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [["has_the_recipe", "has_lv119"]],
+  "rewards": {"recipes": ["alpha_secure_case:ss_lv119_emergency"]}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:titanium_plate",
+  "level": 3,
+  "resistance": false,
+  "armor": 4.0,
+  "toughness": 2.5,
+  "durability": 650,
+  "rarity": "epic",
+  "tooltip_prefix": "titanium_plate",
+  "order": 3
+}

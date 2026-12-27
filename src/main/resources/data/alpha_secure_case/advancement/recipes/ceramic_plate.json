@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {"recipes": "alpha_secure_case:ceramic_plate"},
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [["has_the_recipe"]],
+  "rewards": {"recipes": ["alpha_secure_case:ceramic_plate"]}
+}

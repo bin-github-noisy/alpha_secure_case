@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compass": {
+      "conditions": {"items": [{"items": "minecraft:compass"}]},
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {"recipes": "alpha_secure_case:comm_3_bvs"},
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [["has_the_recipe", "has_compass"]],
+  "rewards": {"recipes": ["alpha_secure_case:comm_3_bvs"]}
+}

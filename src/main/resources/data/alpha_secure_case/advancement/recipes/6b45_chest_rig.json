@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_leather": {
+      "conditions": {"items": [{"items": "minecraft:leather"}]},
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {"recipes": "alpha_secure_case:6b45_chest_rig"},
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [["has_the_recipe", "has_leather"]],
+  "rewards": {"recipes": ["alpha_secure_case:6b45_chest_rig"]}
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CPC", "LIL", "LRL"],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "minecraft:compass",
+    "L": "minecraft:leather",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone"
+  },
+  "result": {"id": "alpha_secure_case:comm_3_bvs"}
+}

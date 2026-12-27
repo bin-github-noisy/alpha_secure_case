@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NTN",
+    "NTN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_scrap",
+    "T": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "alpha_secure_case:titanium_plate"
+  }
+}

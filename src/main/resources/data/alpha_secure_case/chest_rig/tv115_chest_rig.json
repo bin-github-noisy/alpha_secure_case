@@ -1,0 +1,18 @@
+{
+  "id": "alpha_secure_case:tv115_chest_rig",
+  "compartments": [
+    [
+      3,
+      3
+    ]
+  ],
+  "rarity": "epic",
+  "tier": 1,
+  "tooltip_prefix": "tv115_chest_rig",
+  "order": 1,
+  "mount": {
+    "scale": 0.75,
+    "center_y": 0.375,
+    "anchor_z": 0.33594
+  }
+}

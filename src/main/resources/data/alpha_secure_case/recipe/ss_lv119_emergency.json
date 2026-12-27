@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": ["alpha_secure_case:ss_lv119", "minecraft:orange_dye"],
+  "result": {"id": "alpha_secure_case:ss_lv119_emergency"}
+}

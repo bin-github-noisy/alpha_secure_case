@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:book", "minecraft:paper", "minecraft:paper"],
+  "result": {"id": "alpha_secure_case:addon_guide"}
+}

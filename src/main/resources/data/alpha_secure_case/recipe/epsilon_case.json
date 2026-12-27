@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "D": "minecraft:diamond",
+    "A": "alpha_secure_case:alpha_case"
+  },
+  "pattern": [
+    "GDG",
+    "GAG",
+    "GGG"
+  ],
+  "result": {
+    "id": "alpha_secure_case:epsilon_case"
+  }
+}

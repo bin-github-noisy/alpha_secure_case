@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:ceramic_plate",
+  "level": 2,
+  "resistance": false,
+  "armor": 4.0,
+  "toughness": 1.0,
+  "durability": 300,
+  "rarity": "rare",
+  "tooltip_prefix": "ceramic_plate",
+  "order": 2
+}

@@ -1,0 +1,23 @@
+{
+  "id": "alpha_secure_case:fcpc_v6",
+  "compartments": [
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "rarity": "epic",
+  "tier": 2,
+  "tooltip_prefix": "fcpc_v6",
+  "order": 2,
+  "mount": {
+    "scale": 0.8,
+    "center_x": -0.0098,
+    "center_y": 0.31875,
+    "center_z": -0.059272
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:ceramic_titanium_plate",
+  "level": 7,
+  "resistance": true,
+  "armor": 8.0,
+  "toughness": 4.0,
+  "durability": 1100,
+  "rarity": "epic",
+  "tooltip_prefix": "ceramic_titanium_plate",
+  "order": 7
+}

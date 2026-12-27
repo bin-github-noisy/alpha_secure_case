@@ -1,0 +1,17 @@
+{
+  "refresh_ticks": 40,
+  "resistance": {
+    "rig_weight": 1.0,
+    "plate_weight": 1.0,
+    "divisor": 3.0,
+    "min_amplifier": 0,
+    "max_amplifier": 3
+  },
+  "protection": {
+    "rig_weight": 1.0,
+    "plate_weight": 1.0,
+    "divisor": 2.0,
+    "min_level": 1,
+    "max_level": 8
+  }
+}

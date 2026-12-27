@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "cn.blockforge.generated.alphasecurecase.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenMixin",
+    "CreativeModeInventoryScreenMixin",
+    "InventoryScreenMixin",
+    "LivingEntityRendererMixin",
+    "LivingEntityRenderStateMixin",
+    "SlotPositionMixin",
+    "SlotWrapperAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

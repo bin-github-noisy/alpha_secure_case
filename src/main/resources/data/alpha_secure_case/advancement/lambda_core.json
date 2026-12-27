@@ -1,0 +1,34 @@
+{
+  "parent": "alpha_secure_case:root",
+  "criteria": {
+    "got_lambda_case": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alpha_secure_case:lambda_case"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.alpha_secure_case.lambda_core.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "alpha_secure_case:lambda_case"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.alpha_secure_case.lambda_core.title"
+    }
+  },
+  "requirements": [
+    [
+      "got_lambda_case"
+    ]
+  ]
+}

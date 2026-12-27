@@ -1,0 +1,38 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": {
+      "sprite": "alpha_secure_case:block/ritual_circle"
+    },
+    "line": {
+      "sprite": "alpha_secure_case:block/ritual_circle",
+      "force_translucent": true
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        -8,
+        0.15,
+        -16
+      ],
+      "to": [
+        32,
+        0.15,
+        24
+      ],
+      "shade_direction_override": "up",
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#line"
+        }
+      }
+    }
+  ]
+}

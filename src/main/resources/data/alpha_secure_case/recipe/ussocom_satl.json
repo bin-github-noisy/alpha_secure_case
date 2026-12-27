@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SLS", "LWL", "LCL"],
+  "key": {
+    "S": "minecraft:string",
+    "L": "minecraft:leather",
+    "W": "minecraft:white_wool",
+    "C": "minecraft:chest"
+  },
+  "result": {"id": "alpha_secure_case:ussocom_satl"}
+}

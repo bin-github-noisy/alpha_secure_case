@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:graphene_plate",
+  "level": 8,
+  "resistance": true,
+  "armor": 10.0,
+  "toughness": 5.0,
+  "durability": 1300,
+  "rarity": "epic",
+  "tooltip_prefix": "graphene_plate",
+  "order": 8
+}

@@ -1,0 +1,11 @@
+{
+  "id": "alpha_secure_case:boron_carbide_plate",
+  "level": 5,
+  "resistance": true,
+  "armor": 6.0,
+  "toughness": 3.0,
+  "durability": 800,
+  "rarity": "epic",
+  "tooltip_prefix": "boron_carbide_plate",
+  "order": 5
+}

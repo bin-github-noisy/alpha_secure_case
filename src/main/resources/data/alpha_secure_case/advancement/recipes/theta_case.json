@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gamma_case": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alpha_secure_case:gamma_case"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "alpha_secure_case:theta_case"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gamma_case"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "alpha_secure_case:theta_case"
+    ]
+  }
+}
